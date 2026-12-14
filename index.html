@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vamshi Vasam — Portfolio</title>
+<meta name="claude:search" content="A personal developer portfolio website for an AI and data engineer. Visitors read an intro, browse grouped technical skills with logos, scroll a work-experience timeline and open project cards linking to live demos and GitHub code. Dark one-page site with a sticky menu, similar to a Next.js developer portfolio template.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<style>
+:root{color-scheme:dark;--bg:#0a0d18;--panel:#121729;--line:#232a45;--ink:#eef2ff;--mute:#a3abc8;--acc:#4f7cff;--acc2:#9fb6ff;--ok:#34d399}
+:root[data-theme=light]{color-scheme:light;--bg:#f5f7ff;--panel:#fff;--line:#d9e0f5;--ink:#0a0d18;--mute:#4b5470;--acc:#1240e0;--acc2:#1240e0;--ok:#0a8a5f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.kicker{color:var(--acc2);font-weight:600;font-size:15px;margin-bottom:6px}
+h2{font-size:clamp(32px,5vw,48px)}
+.lead{color:var(--mute);max-width:68ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font:700 18px "Space Grotesk",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--acc);color:#fff;font-size:14px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:10px 12px;text-decoration:none;color:var(--mute);font-weight:500;border-radius:8px}
+nav ul a:hover{color:var(--ink);background:var(--panel)}
+@media(max-width:560px){.logo span{display:none}nav ul a{padding:10px 8px;font-size:15px}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#about"><b>VV</b><span>Vamshi Vasam</span></a>
+  <ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="resume.pdf">Resume</a></li></ul>
+</div></nav>
+
+<style>
+.hero{padding:56px 0 64px;background:radial-gradient(800px 420px at 85% 20%,color-mix(in srgb,var(--acc) 22%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hi{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.av{width:72px;height:72px;border-radius:50%;background:linear-gradient(140deg,var(--acc),#0a0d18);display:grid;place-items:center;font:700 26px "Space Grotesk";color:#fff;border:2px solid var(--acc2)}
+.hero h1{font-size:clamp(40px,6.4vw,64px)}
+.hero h1 em{font-style:normal;color:var(--acc2)}
+.hero p{color:var(--mute);font-size:18px;max-width:52ch;margin:18px 0 26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.term{background:#0d1222;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 30px 80px -30px #000;color:#dfe6ff;font:14px/1.7 ui-monospace,Menlo,monospace}
+.term .bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid #232a45;align-items:center}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#3a4262}
+.term .bar span{margin-left:8px;color:#8b93b3;font-size:13px}
+.term pre{margin:0;padding:18px;overflow-x:auto}
+.c1{color:#8b93b3}.c2{color:#9fb6ff}.c3{color:#34d399}.c4{color:#ff8a7a}
+.meter{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;gap:10px;align-items:center;padding:0 18px 8px;font-size:13px}
+.meter div{height:8px;border-radius:4px;background:#232a45;overflow:hidden}
+.meter div b{display:block;height:100%;background:#4f7cff}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero" id="about"><div class="wrap">
+  <div>
+    <div class="hi"><div class="av">VV</div><div class="kicker">AI &amp; Data Engineer · Richmond, VA</div></div>
+    <h1>Hi, I'm <em>Vamshi</em>.</h1>
+    <p>I build data pipelines, LLM applications and the evaluation tools that show where AI systems succeed and fail. Open to roles across the United States.</p>
+    <div class="row">
+      <a class="btn p" href="mailto:vvasam66@gmail.com">Let's talk</a>
+      <a class="btn" href="https://www.linkedin.com/in/vasam-vamshi-149699247/"><i class="devicon-linkedin-plain"></i>LinkedIn</a>
+      <a class="btn" href="https://github.com/vamshi1823"><i class="devicon-github-original"></i>GitHub</a>
+    </div>
+  </div>
+  <div class="term" aria-label="Illustration of an evaluation run in a terminal">
+    <div class="bar"><i></i><i></i><i></i><span>eval_run.py</span></div>
+<pre><span class="c1">$</span> python eval_run.py --suite regression
+<span class="c2">→</span> loading test set ........ <span class="c3">ok</span>
+<span class="c2">→</span> scoring model versions .. <span class="c3">ok</span>
+<span class="c2">→</span> schema checks ........... <span class="c4">2 flagged</span>
+<span class="c1"># failures traced and logged for review</span></pre>
+    <div class="meter"><span>v1 baseline</span><div><b style="width:64%"></b></div><span>0.64</span></div>
+    <div class="meter" style="padding-bottom:18px"><span>v2 candidate</span><div><b style="width:81%;background:#34d399"></b></div><span>0.81</span></div>
+  </div>
+</div></header>
+
+<section id="overview"><div class="wrap">
+  <div class="kicker">Introduction</div>
+  <h2>Overview</h2>
+  <p class="lead">I'm an AI and data engineer with 3+ years of experience across batch ETL in PySpark, backend services and applied LLM work. I write Python with pytest and GitHub Actions gating every change, use AI coding agents such as Claude Code and Cursor every day, and like tracing a failure to its root cause instead of patching around it. I hold an M.S. in Management Information Systems (STEM) from Wilmington University.</p>
+</div></section>
+
+<style>
+.groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin-top:32px}
+.grp{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.grp h3{font-size:18px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:14px}
+.chip i{font-size:17px}
+.chip .d{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+</style>
+<section id="skills" style="padding-top:24px"><div class="wrap">
+  <div class="kicker">What I work with</div>
+  <h2>Skills</h2>
+  <div class="groups" id="groups"></div>
+</div></section>
+
+<style>
+#work{background:var(--panel);border-block:1px solid var(--line)}
+.tl{margin-top:36px;position:relative;padding-left:32px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.job{position:relative;margin-bottom:28px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.job::before{content:"";position:absolute;left:-29px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--acc);border:3px solid var(--panel)}
+.jh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.job h3{font-size:21px}
+.co{color:var(--acc2);font-weight:600;margin-top:4px}
+.when{color:var(--mute);font-size:14px;font-weight:600}
+.job ul{margin:14px 0 0;padding-left:20px;color:var(--mute)}
+.job li{margin-bottom:6px}
+</style>
+<section id="work"><div class="wrap">
+  <div class="kicker">What I have done so far</div>
+  <h2>Work experience</h2>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin-top:32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.art{height:150px;display:grid;place-items:center;position:relative;overflow:hidden}
+.art svg{width:100%;height:100%}
+.cb{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:20px}
+.card p{color:var(--mute);margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;color:var(--acc2);background:color-mix(in srgb,var(--acc) 14%,transparent);padding:3px 10px;border-radius:999px}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.links a{min-height:40px;padding:0 14px;font-size:14px}
+</style>
+<section id="projects"><div class="wrap">
+  <div class="kicker">My work</div>
+  <h2>Projects</h2>
+  <p class="lead">Each of these is deployed and public. They cover data pipelines, model evaluation, forecasting, anomaly detection and LLM applications, with live demos and the full source code on GitHub.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer h3{color:var(--ink);font-size:24px;margin-bottom:6px}
+</style>
+<footer><div class="wrap">
+  <div><h3>Let's build something.</h3><div>vvasam66@gmail.com · (302) 610-0531</div></div>
+  <div class="row"><a class="btn p" href="mailto:vvasam66@gmail.com">Email me</a><a class="btn" href="https://github.com/vamshi1823">GitHub</a></div>
+  <div style="width:100%;font-size:14px">© 2026 Vamshi Vasam</div>
+</div></footer>
+
+<script>
+{
+const S=[
+ ["Languages",[["Python","devicon-python-plain colored"],["SQL","devicon-azuresqldatabase-plain colored"],["Java","devicon-java-plain colored"],["C++","devicon-cplusplus-plain colored"],["JavaScript","devicon-javascript-plain colored"],["Bash","devicon-bash-plain"]]],
+ ["Machine learning & AI",[["PyTorch","devicon-pytorch-original colored"],["scikit-learn","devicon-scikitlearn-plain colored"],["LightGBM",""],["pandas","devicon-pandas-plain"],["NumPy","devicon-numpy-plain colored"],["LLM evaluation",""],["RAG",""],["Prompt engineering",""]]],
+ ["AI coding agents",[["Claude Code",""],["Cursor",""],["OpenAI Codex",""],["GitHub Copilot","devicon-github-original"],["MCP",""]]],
+ ["Data engineering",[["PySpark","devicon-apachespark-original colored"],["Airflow","devicon-apacheairflow-plain colored"],["Kafka","devicon-apachekafka-original"],["PostgreSQL","devicon-postgresql-plain colored"],["ETL pipelines",""],["Power BI",""],["Tableau",""]]],
+ ["Cloud & infrastructure",[["AWS","devicon-amazonwebservices-plain-wordmark colored"],["GCP","devicon-googlecloud-plain colored"],["Docker","devicon-docker-plain colored"],["Kubernetes","devicon-kubernetes-plain colored"]]],
+ ["Tools & testing",[["Git","devicon-git-plain colored"],["GitHub Actions","devicon-githubactions-plain colored"],["pytest","devicon-pytest-plain colored"],["Flask","devicon-flask-original"],["Streamlit","devicon-streamlit-plain colored"]]]
+];
+document.getElementById('groups').innerHTML=S.map(([h,a])=>`<div class="grp"><h3>${h}</h3><div class="chips">${a.map(([n,c])=>`<span class="chip">${c?`<i class="${c}"></i>`:'<span class="d"></span>'}${n}</span>`).join('')}</div></div>`).join('');
+
+const J=[
+ ["AI and Data Engineer","JSMN International","May 2026 – Nov 2026 · Hybrid",[
+  "Built automated evaluation and reporting tooling that scores system output across versions, so drops in model quality surface before release.",
+  "Built and maintained data pipelines that extract, preprocess and structure source data for downstream ML workflows.",
+  "Added automated validation checks running in CI that catch data and quality regressions before they reach production.",
+  "Worked with cross-functional stakeholders to turn tooling gaps and business requirements into technical approaches."]],
+ ["Data Engineer","DTC – American Technology Consulting","Jan 2021 – Dec 2023 · Hybrid",[
+  "Designed batch ETL pipelines in PySpark that ingest, clean and transform large record volumes into structured datasets.",
+  "Prepared NLP training data by converting raw unstructured text into modeling-ready features across 10,000+ samples.",
+  "Ran root-cause analysis that surfaced a systematic data-quality pattern, and documented pipelines so runs could be reproduced.",
+  "Built Power BI and Tableau reports so stakeholders could follow key metrics without one-off extracts."]],
+ ["Software Development Engineer Intern","Copart","Jan 2020 – Dec 2020 · Remote",[
+  "Developed backend features in Java and Spring Boot as part of an Agile team.",
+  "Wrote JUnit unit tests and tested APIs with Postman to confirm endpoints behaved correctly.",
+  "Built internal reporting dashboards with SQL and Node.js."]]
+];
+document.getElementById('tl').innerHTML=J.map(([t,c,w,b])=>`<article class="job"><div class="jh"><div><h3>${t}</h3><div class="co">${c}</div></div><div class="when">${w}</div></div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+// small drawn header per project: kind decides the motif
+const art=(k,c)=>{
+ const bg=`<rect width="400" height="150" fill="${c}"/>`;
+ if(k==='bars')return `<svg viewBox="0 0 400 150" preserveAspectRatio="none">${bg}${[40,70,55,95,80,110].map((h,i)=>`<rect x="${40+i*55}" y="${130-h}" width="32" height="${h}" rx="4" fill="#fff" opacity="${.35+i*.1}"/>`).join('')}</svg>`;
+ if(k==='line')return `<svg viewBox="0 0 400 150" preserveAspectRatio="none">${bg}<path d="M0 110 C60 90 90 120 140 80 S230 40 270 70 S350 30 400 40 L400 150 L0 150Z" fill="#fff" opacity=".18"/><path d="M0 110 C60 90 90 120 140 80 S230 40 270 70 S350 30 400 40" stroke="#fff" stroke-width="3" fill="none"/></svg>`;
+ if(k==='spike')return `<svg viewBox="0 0 400 150" preserveAspectRatio="none">${bg}<polyline points="0,90 40,85 80,92 120,88 160,90 190,30 220,91 260,86 300,89 340,84 400,88" stroke="#fff" stroke-width="3" fill="none"/><circle cx="190" cy="30" r="9" fill="none" stroke="#fff" stroke-width="3"/></svg>`;
+ if(k==='doc')return `<svg viewBox="0 0 400 150" preserveAspectRatio="none">${bg}<rect x="150" y="22" width="100" height="112" rx="8" fill="#fff" opacity=".9"/>${[42,58,74,90].map((y,i)=>`<rect x="166" y="${y}" width="${68-i*8}" height="7" rx="3" fill="${c}"/>`).join('')}<circle cx="252" cy="118" r="20" fill="#fff"/><path d="M243 118 l7 7 l12 -14" stroke="${c}" stroke-width="4" fill="none"/></svg>`;
+ if(k==='nodes')return `<svg viewBox="0 0 400 150" preserveAspectRatio="none">${bg}<g stroke="#fff" stroke-width="2" opacity=".7"><line x1="90" y1="75" x2="200" y2="40"/><line x1="90" y1="75" x2="200" y2="110"/><line x1="200" y1="40" x2="310" y2="75"/><line x1="200" y1="110" x2="310" y2="75"/></g>${[[90,75],[200,40],[200,110],[310,75]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="14" fill="#fff"/>`).join('')}</svg>`;
+ return `<svg viewBox="0 0 400 150" preserveAspectRatio="none">${bg}${[0,1,2,3].map(i=>`<rect x="${60+i*75}" y="45" width="55" height="60" rx="8" fill="#fff" opacity="${.3+i*.18}"/>`).join('')}<path d="M115 75 h20 M190 75 h20 M265 75 h20" stroke="#fff" stroke-width="3"/></svg>`;
+};
+const P=[
+ ["LLMOps Evaluation Dashboard","Automated framework that scores LLM output across versions on identical inputs, with pytest regression checks running in GitHub Actions on every commit.",["Python","pytest","GitHub Actions","Streamlit"],"bars","#1240e0","https://llmops-eval-dashboard-b2ttdvtgskbrgcjztjnq8r.streamlit.app","https://github.com/vamshi1823/llmops-eval-dashboard"],
+ ["Grocery Demand Forecasting","Quantile demand forecasting with LightGBM, evaluated by rolling-origin backtesting against a seasonal baseline, with an interactive forecast explorer. Built with Claude Code.",["LightGBM","pandas","Streamlit","Claude Code"],"line","#0a7d5c","https://grocery-demand-forecasting-49bxnkztm6fbfhwuuqjtry.streamlit.app","https://github.com/vamshi1823/grocery-demand-forecasting"],
+ ["AI-Powered Resume Screener","LLM application used by 50+ people that extracts structured records from PDF resumes, validates every record and scores the match against a job description.",["LLM APIs","PostgreSQL","Streamlit"],"doc","#7a3fd1","https://resume-screener-bxc9bkagkzdfbrvnxkguqy.streamlit.app","https://github.com/vamshi1823/resume-screener"],
+ ["Job Market Intelligence Platform","End-to-end ETL pipeline that cleans and structures 71,913 scraped job postings into a queryable store, with a dashboard for exploring hiring trends.",["Python","SQL","ETL","Streamlit"],"pipe","#c2410c","https://job-market-intelligence-y8hygxr7kcmzprkkm9sy3k.streamlit.app","https://github.com/vamshi1823/job-market-intelligence"],
+ ["Security Log Anomaly Detector","Feature engineering on raw log data and an unsupervised anomaly-detection model, served through a Flask REST API with a web front end.",["scikit-learn","Flask","REST API","Render"],"spike","#b91c1c","https://security-log-anomaly-detector.onrender.com","https://github.com/vamshi1823/Security-log-anomaly-detector"],
+ ["Self-Learning AI Model","Chat agent with persistent memory that recalls what it learned in earlier conversations, built with Mem0, Qdrant and the OpenAI API and packaged with Docker.",["Mem0","Qdrant","OpenAI API","Docker"],"nodes","#0e7490","","https://github.com/vamshi1823/Self-learning-AI-Model"]
+];
+document.getElementById('cards').innerHTML=P.map(([t,d,tg,k,c,live,gh])=>`<article class="card"><div class="art">${art(k,c)}</div><div class="cb"><h3>${t}</h3><p>${d}</p><div class="tags">${tg.map(x=>`<span>${x}</span>`).join('')}</div><div class="links">${live?`<a class="btn p" href="${live}">Live demo</a>`:''}<a class="btn" href="${gh}"><i class="devicon-github-original"></i>Code</a></div></div></article>`).join('');
+}
+</script>
+</body>
+</html>

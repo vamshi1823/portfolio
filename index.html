@@ -146,7 +146,7 @@ nav ul a:hover{color:var(--ink);background:var(--panel)}
 <section id="projects"><div class="wrap">
   <div class="kicker">My work</div>
   <h2>Projects</h2>
-  <p class="lead">Each of these is deployed and public. They cover data pipelines, model evaluation, forecasting, anomaly detection and LLM applications, with live demos and the full source code on GitHub.</p>
+  <p class="lead">Each of these is deployed and public. They cover data pipelines, model evaluation, speech recognition, forecasting, anomaly detection and LLM applications, with live demos and the full source code on GitHub.</p>
   <div class="cards" id="cards"></div>
 </div></section>
 
@@ -165,7 +165,7 @@ footer h3{color:var(--ink);font-size:24px;margin-bottom:6px}
 {
 const S=[
  ["Languages",[["Python","devicon-python-plain colored"],["SQL","devicon-azuresqldatabase-plain colored"],["Java","devicon-java-plain colored"],["C++","devicon-cplusplus-plain colored"],["JavaScript","devicon-javascript-plain colored"],["Bash","devicon-bash-plain"]]],
- ["Machine learning & AI",[["PyTorch","devicon-pytorch-original colored"],["scikit-learn","devicon-scikitlearn-plain colored"],["LightGBM",""],["pandas","devicon-pandas-plain"],["NumPy","devicon-numpy-plain colored"],["LLM evaluation",""],["RAG",""],["Prompt engineering",""]]],
+ ["Machine learning & AI",[["PyTorch","devicon-pytorch-original colored"],["scikit-learn","devicon-scikitlearn-plain colored"],["LightGBM",""],["pandas","devicon-pandas-plain"],["NumPy","devicon-numpy-plain colored"],["LLM evaluation",""],["RAG",""],["Prompt engineering",""],["Speech recognition",""],["Whisper",""]]],
  ["AI coding agents",[["Claude Code",""],["Cursor",""],["OpenAI Codex",""],["GitHub Copilot","devicon-github-original"],["MCP",""]]],
  ["Data engineering",[["PySpark","devicon-apachespark-original colored"],["Airflow","devicon-apacheairflow-plain colored"],["Kafka","devicon-apachekafka-original"],["PostgreSQL","devicon-postgresql-plain colored"],["ETL pipelines",""],["Power BI",""],["Tableau",""]]],
  ["Cloud & infrastructure",[["AWS","devicon-amazonwebservices-plain-wordmark colored"],["GCP","devicon-googlecloud-plain colored"],["Docker","devicon-docker-plain colored"],["Kubernetes","devicon-kubernetes-plain colored"]]],
@@ -202,6 +202,7 @@ const art=(k,c)=>{
  return `<svg viewBox="0 0 400 150" preserveAspectRatio="none">${bg}${[0,1,2,3].map(i=>`<rect x="${60+i*75}" y="45" width="55" height="60" rx="8" fill="#fff" opacity="${.3+i*.18}"/>`).join('')}<path d="M115 75 h20 M190 75 h20 M265 75 h20" stroke="#fff" stroke-width="3"/></svg>`;
 };
 const P=[
+ ["Speech Robustness Lab","Benchmarks Whisper and wav2vec2 speech recognition on 100 LibriSpeech clips under added noise (clean, 20, 10 and 5 dB), measuring word error rate and speed, with an interactive results dashboard.",["Python","Whisper","wav2vec2","Streamlit"],"line","#be185d","https://speech-robustness-lab.streamlit.app","https://github.com/vamshi1823/speech-robustness-lab"],
  ["LLMOps Evaluation Dashboard","Automated framework that scores LLM output across versions on identical inputs, with pytest regression checks running in GitHub Actions on every commit.",["Python","pytest","GitHub Actions","Streamlit"],"bars","#1240e0","https://llmops-eval-dashboard-b2ttdvtgskbrgcjztjnq8r.streamlit.app","https://github.com/vamshi1823/llmops-eval-dashboard"],
  ["Grocery Demand Forecasting","Quantile demand forecasting with LightGBM, evaluated by rolling-origin backtesting against a seasonal baseline, with an interactive forecast explorer. Built with Claude Code.",["LightGBM","pandas","Streamlit","Claude Code"],"line","#0a7d5c","https://grocery-demand-forecasting-49bxnkztm6fbfhwuuqjtry.streamlit.app","https://github.com/vamshi1823/grocery-demand-forecasting"],
  ["AI-Powered Resume Screener","LLM application used by 50+ people that extracts structured records from PDF resumes, validates every record and scores the match against a job description.",["LLM APIs","PostgreSQL","Streamlit"],"doc","#7a3fd1","https://resume-screener-bxc9bkagkzdfbrvnxkguqy.streamlit.app","https://github.com/vamshi1823/resume-screener"],
